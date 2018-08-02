@@ -26,6 +26,14 @@
         upvotes: 10,
         parent_id: null,
         date_created: 01/01/2010
+      },
+      125: {
+        project_id: 91,
+        author_id: 105,
+        body: 'i think it could have looked better...',
+        upvotes: -10,
+        parent_id: 124,
+        date_created: 01/01/2010
       }
     },
     users: {
