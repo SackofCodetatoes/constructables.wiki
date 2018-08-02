@@ -8,7 +8,7 @@
         author: 'user_name',
         author_id: 1,
         featured: false,
-        views: 90,
+        views: 4,
       }
     },
     project_steps: {
