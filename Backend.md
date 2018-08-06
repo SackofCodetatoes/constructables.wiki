@@ -3,8 +3,8 @@
 
 #API Endpoints
 ## `users`
-* `GET / api/users` gets user informatin 
-* `POST / api/users` creates a new user/signup
+* `GET / api/members` gets user informatin 
+* `POST / api/members` creates a new user/signup
 
 ## `session`
 * `POST / api/session` logs in user 
