@@ -20,6 +20,7 @@
     },
     comments: {
       124: {
+        id: 124,
         project_id: 91,
         author_id: 85,
         body: 'Wow, this looks great!',
@@ -28,6 +29,7 @@
         date_created: 01/01/2010
       },
       125: {
+        id: 125,
         project_id: 91,
         author_id: 105,
         body: 'i think it could have looked better...',
@@ -38,6 +40,7 @@
     },
     users: {
       1: {
+        id: 1,
         username: 'idy',
         projects: [1,5,91],
         img_url: 'www.google.com/puppy/pict1'
