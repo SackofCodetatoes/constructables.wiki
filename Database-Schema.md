@@ -30,5 +30,7 @@ Database Schema:
 | project_id    | integer | not-null |
 | user_id    | integer | not-null |
 | upvotes   | integer| not-null |
+| parent_comment_id | id|  |
 | created_at   | datetime| not-null |
 | updated_at | datetime| not-null |
+
