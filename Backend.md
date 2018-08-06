@@ -1,7 +1,7 @@
 # HTML
 * `GET / StaticPagesController#root`
 
-#API Endpoints
+# API Endpoints
 ## `users`
 * `GET / api/members` gets user informatin 
 * `POST / api/members` creates a new user/signup
