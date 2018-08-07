@@ -1,5 +1,5 @@
 # Minimum Viable Product:
-1. ### Users can Signup and Login (User Authentication) ~ 2 days (8/7 - 8/9)
+1. ### User Authentication ~ 2 days (8/7 - 8/9)
     * Build authentication for users
     * Adequate styling
     * Smooth, bug-free navigation
@@ -20,7 +20,7 @@
     * Smooth, bug-free navigation 
     * Adequate Seed Data
 
-4. ### Commenting on Projects ~ 2 days (8/12 - 8/13)
+4. ### Project Comments ~ 2 days (8/12 - 8/13)
     * Allows logged in users to submit a comment body
     * Allows logged in users to submit a comment image
     * Users can see other user comments 
@@ -42,7 +42,7 @@
     * Smooth, bug-free navigation 
     * Adequate Seed Data
 
-7. ### production README ~ 1/2 day (8/17)
+7. ### Production README ~ 1/2 day (8/17)
     * Contains an overview of the site
     * Contains pictures and code snippets
     * Adequate styling
