@@ -15,15 +15,17 @@
       * Users can see project steps and pictures
     * Logged in users can write projects
         * Users can add pictures
-        * Users can add steps to the project   
+        * Users can add steps to the project  
+    * Users can edit/update Project
+    * Users can delete projects
     * Adequate styling
     * Smooth, bug-free navigation 
     * Adequate Seed Data
 
 4. ### Project Comments ~ 2 days (8/12 - 8/13)
-    * Allows logged in users to submit a comment body
-    * Allows logged in users to submit a comment image
-    * Users can see other user comments 
+    * logged in users can submit a comment body
+    * logged in users can submit a comment image
+    * Users can see other users comments 
     * Adequate styling
     * Smooth, bug-free navigation 
     * Adequate Seed Data
