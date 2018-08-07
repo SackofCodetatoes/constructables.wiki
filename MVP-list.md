@@ -1,26 +1,56 @@
-Minimum Viable Product:
-* Allows User Signup and Login
-* Contains Projects displayed in grid view with author
-* Projects have detailed view
-* Allows for commenting on projects
-* Allows adding photos and videos to projects
-* Searches projects by keywordsa# Minimum Viable Product:
-1. Allows User Signup and Login (User Authentication) + Demo
-2. production README
+# Minimum Viable Product:
+1. Users can Signup and Login (User Authentication) ~ 2 days
+    * Build authentication for users
+    * Adequate styling
+    * Smooth, bug-free navigation
+    * Adequate seed data
 
-2. Contains Projects displayed in grid view with author
-3. Projects have detailed view
-4. Allows for commenting on projects
-5. Allows adding photos and videos to projects
-6. Searches projects by keywords
+2. Host on Heroku ~ 1/2 day
+    * Website should be active on Heroku
+    * Occasionally Ping website it prevent slowdown
+
+3. Projects ~ 3 days (sat evenening)
+    * Users can view index of projects
+    * Users can select a project to view details
+      * Users can see project steps and pictures
+    * Logged in users can write projects
+        * Users can add pictures
+        * Users can add steps to the project   
+    * Adequate styling
+    * Smooth, bug-free navigation 
+    * Adequate Seed Data
+
+4. Commenting on Projects ~ 2 days
+    * Allows logged in users to submit a comment body
+    * Allows logged in users to submit a comment image
+    * Users can see other user comments 
+    * Adequate styling
+    * Smooth, bug-free navigation 
+    * Adequate Seed Data
+
+6. Adding photos and videos to projects ~ 1 day   
+    * Users can add photos to projects
+    * Users can add videos to projects
+    * Adequate styling
+    * Smooth, bug-free navigation 
+    * Adequate Seed Data   
+
+7. Searching projects by keywords ~ 2 days
+    * User can search a project by keywords
+    * Users can view a grid of projects by search
+    * Adequate styling
+    * Smooth, bug-free navigation 
+    * Adequate Seed Data
+
+2. production README ~ 1/2 day
+    * Contains an overview of the site
+    * Contains pictures and code snippets
+    * Adequate styling
+    * Smooth navigation
+
 
 * **Bonus**: Featured Project Channels
+* **Bonus**: Community Topics
 * **Bonus**: Welcome splash page with search categories
 * **Bonus**: Categories
 * **Bonus**: Allows users to Favorite a project
-* **Bonus**: Recommends similar projects
-* **Bonus**: Featured Project Channels
-* **Bonus**: Welcome splash page with search categories
-* **Bonus**: Categories
-* **Bonus**: Allows users to Favorite a project
-* **Bonus**: Recommends similar projects
