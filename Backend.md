@@ -4,7 +4,7 @@
 # API Endpoints
 ## `users`
 * `GET /api/users` gets user informatin 
-* `POST /api/users` creates a new user/signup
+* `POST /api/users` creates a new user(signup)
 
 ## `session`
 * `POST /api/session` logs in user 
