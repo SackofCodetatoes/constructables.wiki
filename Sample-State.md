@@ -57,7 +57,8 @@
   },
   errors: {
     login: ["Username field cant be blank", "Password field cant be blank"],
-    projectForm: ["Project needs a title", "Project needs at least one step"]
+    projectForm: ["Project needs a title", "Project needs at least one step"],
+    session: ["No current user!"],
   }
 }
 ```
