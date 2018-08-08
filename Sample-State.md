@@ -6,50 +6,58 @@
         id: 91,
         title: 'some title',
         author: 'user_name',
-        author_id: 1,
-        featured: false,
-        views: 4,
+        userId: 1,
       }
     },
-    project_steps: {
-      91:{
-        project_id: 91,
-        body: 'step 1: find appropriate materials. 'step 2: gain world dominance...'
+    steps: {
+      131:{
+        projectId: 91,
+        stepIndex: 1,
+        title: "Resource Gathering"
+        body: 'First make sure you have acquired the right resources'
       }
-
+      132:{
+        projectId: 91,
+        stepIndex: 2,
+        title: "Put the resources together"
+        body: 'This step is self explanatory'
+      }
     },
     comments: {
       124: {
         id: 124,
-        project_id: 91,
-        author_id: 85,
+        projectId: 91,
+        userId: 85,
         body: 'Wow, this looks great!',
-        upvotes: 10,
-        parent_id: null,
-        date_created: 01/01/2010
+        parentCommentId: null,
+        createdAt: 01/01/2010
       },
       125: {
         id: 125,
-        project_id: 91,
-        author_id: 105,
+        projectId: 91,
+        userId: 105,
         body: 'i think it could have looked better...',
-        upvotes: -10,
-        parent_id: 124,
-        date_created: 01/01/2010
+        parentCommentId: 124,
+        createdAt: 01/01/2010
       }
     },
     users: {
       1: {
         id: 1,
-        username: 'idy',
-        projects: [1,5,91],
-        img_url: 'www.google.com/puppy/pict1'
+        userName: 'iluvDiy',
+        imgUrl: 'some/url/to/img/storage'
       }    
-    },
-    ui: {
-      image_loading: false;
-      pdf_download_option: true;
     }
+  },
+  ui: {
+    loading: false;
+  },
+  session: {
+    currentUserId: 91
+  },
+  errors: {
+    login: ["Username field cant be blank", "Password field cant be blank"],
+    projectForm: ["Project needs a title", "Project needs at least one step"]
   }
 }
 ```
