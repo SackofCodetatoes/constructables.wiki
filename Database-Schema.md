@@ -7,6 +7,7 @@ Database Schema:
 | id              | integer  | not-null, primary key     |
 | username        | string   | not-null, unique, indexed |
 | email           | string   | not-null, unique, indexed |
+| img_url         | string   |                           |
 | password_digest | string   | not-null                  |
 | session_token   | string   | not-null, unique, indexed |
 | created_at      | datetime | not-null                  |
@@ -31,12 +32,13 @@ Database Schema:
 | column name     | data type  | details  |
 | -------------   |------------| -----    |
 | id              | integer    | not-null, primary key |
-| project_id      | integer    | not-null, primary key |
+| project_id      | integer    | not-null |
 | title           | string     | not-null |
 | body            | text       | not-null |
 | step-index      | integer    | not-null |
 | created_at      | datetime   | not-null |
 | updated_at      | datetime   | not-null |
+
  *  Foreign key: project_id => Projects.id
 
 
