@@ -10,7 +10,7 @@ Components Structure:
 
 Routes will render components at the (Page Loaded) section.
 * `/`
-    * SplashPage (Search for Projects)
+    * `SplashPage` (Search for Projects)
 * `/login`
     * `SessionForm`
 * `/signup`
