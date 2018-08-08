@@ -4,20 +4,18 @@ Components Structure:
 * `Root` 
   * `App`
     * `NavBar`
+      * `CreateProjectButton`
     * (Page Loaded Here)
     * `FooterBar`
 
 Routes for the frontend
 * `/`
-    * Splash Page
+    * Splash Page (Search for Projects)
 * `/login`
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/member/:username`
-    * `UserPage`
-        * `UserFeed`
-* `/id/:project_name`
+* `/id/:projectTitle`
     * `ProjectNavBar`
     * `ProjectPage`
         * `CommentForm`
