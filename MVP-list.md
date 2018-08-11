@@ -3,6 +3,7 @@
     * Build authentication for users
     * Adequate styling
     * Smooth, bug-free navigation
+    * Demo Login
 
 2. ### Host on Heroku ~ 1/2 day (8/9)
     * Website should be active on Heroku
