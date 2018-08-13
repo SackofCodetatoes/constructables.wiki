@@ -5,7 +5,6 @@
       91:{
         id: 91,
         title: 'some title',
-        author: 'user_name',
         userId: 1,
       }
     },
