@@ -35,7 +35,7 @@ Database Schema:
 | project_id      | integer    | not-null |
 | title           | string     | not-null |
 | body            | text       | not-null |
-| step-index      | integer    | not-null |
+| step_index      | integer    | not-null |
 | created_at      | datetime   | not-null |
 | updated_at      | datetime   | not-null |
 
