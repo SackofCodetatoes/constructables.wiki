@@ -12,9 +12,8 @@
 3. ### Projects ~ 3 days (sat evenening) (8/9 - 8/11
     * Users can view index of projects
     * Users can select a project to view details
-      * Users can see project steps and pictures
+      * Users can see project steps
     * Logged in users can write projects
-        * Users can add pictures
         * Users can add steps to the project  
     * Users can edit/update Project
     * Users can delete projects
