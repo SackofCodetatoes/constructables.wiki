@@ -9,7 +9,7 @@
     * Website should be active on Heroku
     * Occasionally Ping website it prevent slowdown
 
-3. ### Projects ~ 3 days (sat evenening) (8/9 - 8/11
+3. ### Projects ~ 3 days (sat evening) (8/9 - 8/11
     * Users can view index of projects
     * Users can select a project to view details
       * Users can see project steps
